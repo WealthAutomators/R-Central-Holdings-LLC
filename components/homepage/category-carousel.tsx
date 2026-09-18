@@ -7,29 +7,25 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 
 const homepageCategorySlugs = [
-  "electronics",
-  "home-kitchen",
-  "bathroom",
-  "educational-toys",
-  "pet-supplies",
-  "beauty",
-  "sports-outdoors",
-  "office-supplies",
-  "fashion-accessories",
-  "baby-products",
+  "home",
+  "kitchen",
+  "everyday",
+  "work",
+  "travel",
+  "outdoor",
+  "personal",
+  "gifts",
 ];
 
 const gradientOverlays = [
-  "from-violet-600/80 to-purple-900/60",
-  "from-amber-500/80 to-orange-600/60",
-  "from-pink-500/80 to-rose-600/60",
-  "from-blue-500/80 to-indigo-600/60",
-  "from-emerald-500/80 to-teal-600/60",
-  "from-fuchsia-500/80 to-purple-600/60",
-  "from-cyan-500/80 to-blue-600/60",
-  "from-orange-500/80 to-red-500/60",
-  "from-rose-500/80 to-pink-600/60",
-  "from-lime-500/80 to-green-600/60",
+  "from-navy/80 to-navy/50",
+  "from-sage/80 to-navy/50",
+  "from-clay/70 to-navy/50",
+  "from-navy/80 to-navy/50",
+  "from-sage/80 to-navy/50",
+  "from-clay/70 to-navy/50",
+  "from-navy/80 to-navy/50",
+  "from-sage/80 to-navy/50",
 ];
 
 export function CategoryCarousel() {
@@ -44,7 +40,7 @@ export function CategoryCarousel() {
             <Link
               key={category.id}
               href={`/categories/${category.slug}`}
-              className="group relative overflow-hidden rounded-xl border border-border bg-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+              className="group relative overflow-hidden border border-border bg-card transition-all duration-300 hover:-translate-y-0.5"
             >
               <div className="relative aspect-[4/3] overflow-hidden">
                 <Image

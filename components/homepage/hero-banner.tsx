@@ -4,61 +4,60 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { heroSlides } from "@/data/homepage";
-import { company } from "@/data/company";
-import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
-import { Carousel } from "@/components/ui/carousel";
 
 export function HeroBanner() {
+  const slide = heroSlides[0];
+
   return (
-    <section className="relative border-b border-border">
-      <Carousel autoplay showDots showArrows className="w-full">
-        {heroSlides.map((slide) => (
-          <div key={slide.id} className="relative aspect-[16/6] min-h-[480px] w-full md:min-h-[560px] lg:aspect-[16/5]">
-            <Image
-              src={slide.image}
-              alt={slide.headline}
-              fill
-              className="object-cover"
-              priority={slide.id === "1"}
-              sizes="100vw"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-primary/50 via-primary/30 to-transparent" />
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(245,158,11,0.12),transparent_55%)]" />
-            <Container className="relative flex h-full items-center">
-              <motion.div
-                className="max-w-xl text-white"
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5 }}
+    <section className="relative min-h-[78vh] w-full overflow-hidden md:min-h-[86vh]">
+      <motion.div
+        className="absolute inset-0"
+        initial={{ scale: 1.06 }}
+        animate={{ scale: 1 }}
+        transition={{ duration: 8, ease: "easeOut" }}
+      >
+        <Image
+          src={slide.image}
+          alt="A contemporary living room with warm daylight, plants, and considered furniture"
+          fill
+          className="object-cover"
+          priority
+          sizes="100vw"
+        />
+      </motion.div>
+      <div className="absolute inset-0 bg-gradient-to-tr from-foreground/80 via-foreground/35 to-foreground/10" />
+      <div className="relative flex min-h-[78vh] items-end px-5 pb-14 sm:px-10 md:min-h-[86vh] md:pb-20 lg:px-16">
+        <motion.div
+          className="max-w-2xl text-white"
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
+        >
+          <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-white/75">
+            Contemporary American living
+          </p>
+          <h1 className="mt-4 font-serif text-4xl leading-[1.1] sm:text-5xl md:text-6xl lg:text-7xl">
+            {slide.headline}
+          </h1>
+          <p className="mt-5 max-w-lg text-base text-white/85 sm:text-lg">{slide.description}</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Button asChild size="lg" className="bg-white text-primary hover:bg-ivory">
+              <Link href={slide.ctaLink}>{slide.ctaText}</Link>
+            </Button>
+            {slide.secondaryCtaText && slide.secondaryCtaLink && (
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="border-white/50 bg-transparent text-white hover:bg-white hover:text-primary"
               >
-                <span className="inline-block rounded-full bg-accent/90 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-white">
-                  {company.name}
-                </span>
-                <h1 className="mt-3 text-2xl font-bold leading-tight sm:text-3xl md:text-4xl lg:text-[2.75rem]">
-                  {slide.headline}
-                </h1>
-                <p className="mt-2 max-w-md text-sm text-white/85 sm:text-base">{slide.description}</p>
-                <div className="mt-4 flex flex-wrap gap-2.5">
-                  <Button asChild size="default" className="bg-white text-primary hover:bg-accent hover:text-white">
-                    <Link href={slide.ctaLink}>{slide.ctaText}</Link>
-                  </Button>
-                  {slide.secondaryCtaText && slide.secondaryCtaLink && (
-                    <Button
-                      asChild
-                      size="default"
-                      variant="outline"
-                      className="border-white/40 bg-transparent text-white hover:bg-white/15 hover:text-white"
-                    >
-                      <Link href={slide.secondaryCtaLink}>{slide.secondaryCtaText}</Link>
-                    </Button>
-                  )}
-                </div>
-              </motion.div>
-            </Container>
+                <Link href={slide.secondaryCtaLink}>{slide.secondaryCtaText}</Link>
+              </Button>
+            )}
           </div>
-        ))}
-      </Carousel>
+        </motion.div>
+      </div>
     </section>
   );
 }

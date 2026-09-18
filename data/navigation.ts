@@ -1,24 +1,46 @@
 import { NavLink } from "@/types";
-import { categories } from "./categories";
 
 export const navigationLinks: NavLink[] = [
-  { label: "Home", href: "/" },
   { label: "Shop", href: "/shop" },
   {
-    label: "Categories",
+    label: "Collections",
     href: "/categories",
-    children: categories.map((c) => ({
-      label: c.name,
-      href: `/categories/${c.slug}`,
-    })),
+    children: [
+      { label: "Home", href: "/categories/home" },
+      { label: "Kitchen", href: "/categories/kitchen" },
+      { label: "Everyday", href: "/categories/everyday" },
+      { label: "Work", href: "/categories/work" },
+      { label: "Travel", href: "/categories/travel" },
+      { label: "Outdoor", href: "/categories/outdoor" },
+      { label: "Personal", href: "/categories/personal" },
+      { label: "Gifts", href: "/categories/gifts" },
+    ],
   },
   { label: "New Arrivals", href: "/new-arrivals" },
-  { label: "Best Sellers", href: "/best-sellers" },
-  { label: "About", href: "/about" },
-  { label: "Contact", href: "/contact" },
+  { label: "Home", href: "/categories/home" },
+  { label: "Everyday", href: "/categories/everyday" },
+  { label: "Work", href: "/categories/work" },
+  { label: "Travel", href: "/categories/travel" },
+  { label: "Outdoor", href: "/categories/outdoor" },
 ];
 
 export const footerLinks = {
+  shop: [
+    { label: "All Products", href: "/shop" },
+    { label: "New Arrivals", href: "/new-arrivals" },
+    { label: "Best Sellers", href: "/best-sellers" },
+    { label: "On Sale", href: "/shop?sale=true" },
+  ],
+  collections: [
+    { label: "Home", href: "/categories/home" },
+    { label: "Kitchen", href: "/categories/kitchen" },
+    { label: "Everyday", href: "/categories/everyday" },
+    { label: "Work", href: "/categories/work" },
+    { label: "Travel", href: "/categories/travel" },
+    { label: "Outdoor", href: "/categories/outdoor" },
+    { label: "Personal", href: "/categories/personal" },
+    { label: "Gifts", href: "/categories/gifts" },
+  ],
   company: [
     { label: "About Us", href: "/about" },
     { label: "Contact Us", href: "/contact" },
@@ -26,6 +48,7 @@ export const footerLinks = {
     { label: "FAQs", href: "/faq" },
   ],
   customerCare: [
+    { label: "Account", href: "/profile" },
     { label: "Track Order", href: "/track-order" },
     { label: "Returns", href: "/returns" },
     { label: "Shipping Policy", href: "/shipping" },

@@ -12,21 +12,21 @@ const DEMO_ORDERS: Record<string, { status: string; date: string; items: string;
   "OC-100234": {
     status: "Delivered",
     date: "June 28, 2026",
-    items: "Luxury Cotton Bath Towel Set × 1",
+    items: "Hotel Stripe Bath Towel Set × 1",
     carrier: "UPS",
     tracking: "1Z999AA10123456784",
   },
   "OC-100567": {
     status: "In Transit",
     date: "July 1, 2026",
-    items: "Plush Hooded Bathrobe × 1, Coastal Stripe Beach Towel × 2",
+    items: "Dayroom Ribbed Knit Throw × 1, Everyday White Ceramic Mugs × 1",
     carrier: "USPS",
     tracking: "9400111899562345678901",
   },
   "OC-100891": {
     status: "Processing",
     date: "July 2, 2026",
-    items: "Microfiber Cleaning Cloth Set × 2",
+    items: "Wood-Wick Mason Candle × 2",
     carrier: "—",
     tracking: "—",
   },
@@ -61,7 +61,7 @@ export function TrackOrderContent() {
       />
       <Container className="pb-16">
         <div className="mx-auto max-w-lg">
-          <form onSubmit={handleTrack} className="rounded-xl border border-border bg-white p-6 md:p-8">
+          <form onSubmit={handleTrack} className="border border-border bg-card p-6 md:p-8">
             <div className="space-y-4">
               <div>
                 <Label htmlFor="order-number">Order Number</Label>
@@ -104,7 +104,7 @@ export function TrackOrderContent() {
           )}
 
           {result && (
-            <div className="mt-6 rounded-xl border border-border bg-white p-6 md:p-8">
+            <div className="mt-6 border border-border bg-card p-6 md:p-8">
               <div className="flex items-center gap-3">
                 {result.status === "Delivered" ? (
                   <CheckCircle className="h-6 w-6 text-primary" />

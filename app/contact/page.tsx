@@ -46,7 +46,7 @@ export default function ContactPage() {
                 { icon: Clock, label: "Hours", value: company.hours },
               ].map(({ icon: Icon, label, value }) => (
                 <div key={label} className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-primary/10">
                     <Icon className="h-4 w-4 text-primary" />
                   </div>
                   <div>
@@ -58,7 +58,7 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <div className="rounded-xl border border-border bg-white p-6 md:p-8">
+          <div className="border border-border bg-card p-6 md:p-8">
             <h2 className="text-xl font-semibold">Send a Message</h2>
 
             {submitted ? (
