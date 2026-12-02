@@ -13,7 +13,7 @@ export const testimonials: Testimonial[] = [
     name: "James P.",
     rating: 5,
     text: "Got the Reading Journal as a gift for my sister and ended up wanting one myself. What won us both over: lined pages.",
-    location: "Warminster, PA",
+    location: "Austin, TX",
   },
   {
     id: "3",
