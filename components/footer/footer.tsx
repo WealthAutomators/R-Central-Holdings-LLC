@@ -15,9 +15,7 @@ export function Footer() {
             <address className="mt-5 text-sm not-italic leading-relaxed text-white/70">
               {company.name}
               <br />
-              {company.address.street}
               <br />
-              {company.address.city}, {company.address.state} {company.address.zip}
               <br />
               <a href={`mailto:${company.email}`} className="mt-2 inline-block text-white transition-colors hover:text-white">
                 {company.email}

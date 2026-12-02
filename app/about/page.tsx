@@ -30,7 +30,7 @@ export default function AboutPage() {
               life — the kind of objects that stay in rotation rather than in a drawer.
             </p>
             <p className="mt-4">
-              Based at 691 Norristown Rd in Warminster, Pennsylvania, we ship a contemporary assortment for
+              We ship a contemporary assortment for
               households, professionals, travelers, and gift buyers. The word “Holdings” is our company name,
               not a financial pitch. What we hold is a point of view: practical design, honest materials, and
               a calmer way to shop.

@@ -59,14 +59,6 @@ export default function RootLayout({
     email: company.email,
     url: siteUrl,
     image: `${siteUrl}/hero/hero-1.jpg`,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: company.address.street,
-      addressLocality: company.address.city,
-      addressRegion: company.address.state,
-      postalCode: company.address.zip,
-      addressCountry: "US",
-    },
     openingHours: "Mo-Fr 09:00-18:00",
   };
 

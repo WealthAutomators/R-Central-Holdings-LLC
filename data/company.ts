@@ -5,13 +5,6 @@ export const company = {
   description:
     "R Central Holdings LLC is a curated shop for useful, well-designed products for modern everyday life — home, kitchen, work, travel, and the hours in between.",
   email: "rcentralholdingsllc@gmail.com",
-  address: {
-    street: "691 Norristown Rd",
-    city: "Warminster",
-    state: "PA",
-    zip: "18966",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/rcentralholdings",
     facebook: "https://facebook.com/rcentralholdings",

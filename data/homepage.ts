@@ -1,6 +1,6 @@
 import { Feature, HeroSlide, PromoBanner } from "@/types";
 
-export const utilityBarMessage = "Complimentary shipping on orders over $75 · Thoughtfully packed in Warminster, PA";
+export const utilityBarMessage = "Complimentary shipping on orders over $75 · Thoughtfully packed";
 
 export const heroSlides: HeroSlide[] = [
   {
@@ -20,7 +20,7 @@ export const brandIntroduction = {
   eyebrow: "R Central Holdings LLC",
   title: "A curated destination for modern everyday life.",
   description:
-    "We select objects that earn their place — practical, attractive, and built for real households. From Warminster, we ship a tightly edited assortment for home, kitchen, work, travel, and the hours in between.",
+    "We select objects that earn their place — practical, attractive, and built for real households. We ship a tightly edited assortment for home, kitchen, work, travel, and the hours in between.",
 };
 
 export const lifestyleCollections = [
@@ -151,7 +151,7 @@ export const aboutSection = {
   checklist: [
     "Edited across home, kitchen, work, travel, and outdoor living",
     "Materials you can name: cotton, oak, leather, stoneware, brass",
-    "Packed and shipped from Warminster, Pennsylvania",
+    "Packed and shipped with care",
     "Straightforward returns and a person on the other end of the email",
   ],
   buttonText: "Our Story",
